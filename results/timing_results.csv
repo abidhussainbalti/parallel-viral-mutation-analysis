@@ -1,0 +1,12 @@
+dataset,n_sequences,processes,time_seconds
+sequential,100,1,0.0119
+sequential,1000,1,0.1042
+sequential,5000,1,0.4957
+sequential,10000,1,0.9966
+parallel,10000,1,0.3738
+parallel,10000,2,0.1862
+parallel,10000,4,0.0947
+parallel,10000,8,0.0515
+parallel,10000,16,0.0620
+parallel,1000,4,0.0101
+parallel,5000,4,0.0493
